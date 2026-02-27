@@ -1,0 +1,34 @@
+{
+  "company_name": "Markdown Presenter",
+  "tagline": "write · present · share",
+  "colors": {
+    "primary": "#3b82f6",
+    "primary_dark": "#2563eb",
+    "primary_light": "#60a5fa",
+    "dark": "#374151",
+    "bg": "#f7f8fa",
+    "card": "#ffffff",
+    "border": "#e2e5ea",
+    "text": "#2c2c2c",
+    "text_muted": "#6b7280"
+  },
+  "lang": "en",
+  "labels": {
+    "editor_title": "MD Editor",
+    "btn_open": "Open",
+    "btn_save": "Save",
+    "btn_present": "Present",
+    "btn_print": "Print",
+    "btn_close": "Close",
+    "placeholder": "Start writing markdown here...\n\n# Heading 1\n## Heading 2\n\n**bold** and *italic*\n\n- bullet points\n- like this\n\n> A blockquote\n\n| Column A | Column B |\n|----------|----------|\n| Cell 1   | Cell 2   |",
+    "footer_hint": "Ctrl+Enter to present · Ctrl+S to save",
+    "chars": "characters",
+    "words": "words",
+    "toast_saved": "File saved.",
+    "toast_loaded": "Loaded:",
+    "toast_empty": "Nothing to present — write some markdown first.",
+    "open_title": "Open .md file",
+    "save_title": "Save as .md",
+    "present_title": "Presentation mode"
+  }
+}
